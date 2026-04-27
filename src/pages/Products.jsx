@@ -1,8 +1,12 @@
 import { useNavigate } from "react-router-dom";
 import products from "../mock-data/products";
+import { useCart } from "../context/CartContext";
+import { useLanguage } from "../context/LanguageContext";
 
 export default function Products() {
   const navigate = useNavigate();
+  const { addToCart } = useCart();
+  const { t } = useLanguage();
 
   const handleViewDetails = (id) => {
     navigate(`/products/${id}`);
@@ -25,7 +29,13 @@ export default function Products() {
                 onClick={() => handleViewDetails(product.id)}
                 className="text-white bg-teal-500 px-4 py-2 rounded-md hover:bg-teal-700 transition"
               >
-                View Details
+                {t.products.viewDetails}
+              </button>
+              <button
+                onClick={() => addToCart(product)}
+                className="text-white bg-amber-500 px-4 py-2 rounded-md hover:bg-amber-700 transition"
+              >
+                {t.products.addToCart}
               </button>
             </div>
           </div>

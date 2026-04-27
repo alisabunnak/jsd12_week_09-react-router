@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+* {
+  font-family: "Bodoni Moda", serif;
+}
+
+@keyframes sakuraSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes petalFall {
+  0%   { transform: translateY(0px)   translateX(0px)              rotate(0deg);   opacity: 1; }
+  50%  { opacity: 0.8; }
+  100% { transform: translateY(200px) translateX(var(--drift, 0px)) rotate(300deg); opacity: 0; }
+}
+
+body {
+  background-color: #FADCDC;
+  background-image: radial-gradient(circle, #FCF6BD 60px, transparent 15px);
+  background-size: 124px 124px;
+}
