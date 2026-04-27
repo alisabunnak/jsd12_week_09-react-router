@@ -24,6 +24,12 @@ const translations = {
       cta: "🛒 Shop now and bring Japan home today",
     },
     products: { addToCart: "Add to Cart", viewDetails: "View Details" },
+    productDetail: {
+      notFound: "Product not found.",
+      productId: "Product ID",
+      addToCart: "Add to Cart",
+      back: "Back to Products",
+    },
     cart: {
       title: "Shopping Cart", empty: "Your cart is empty",
       back: "Back", paid: "Paid", total: "Total",
@@ -53,6 +59,12 @@ const translations = {
       cta: "🛒 今すぐショップして日本をお届け",
     },
     products: { addToCart: "カートに追加", viewDetails: "詳細を見る" },
+    productDetail: {
+      notFound: "商品が見つかりません。",
+      productId: "商品ID",
+      addToCart: "カートに追加",
+      back: "商品一覧に戻る",
+    },
     cart: {
       title: "ショッピングカート", empty: "カートは空です",
       back: "戻る", paid: "支払う", total: "合計",
